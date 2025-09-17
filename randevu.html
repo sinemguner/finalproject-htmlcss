@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elif Güşta Aydın - Randevu Al</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Passions+Conflict&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a class="hidden-lg" href="./hamburger.html"
+        ><img
+          class="hamburger"
+          src="./assets/hamburger.svg"
+          alt="Hamburger Menu"
+      /></a>
+      <ul class="navbar--firstlist hidden-md hidden-sm">
+        <li><a href="./aboutme.html" class="navbar--item">Hakkımda</a></li>
+        <li><a href="./alan.html" class="navbar--item">Alanlar</a></li>
+        <li>
+          <a href="./teknikler.html" class="navbar--item">Teknikler</a>
+        </li>
+        <li>
+          <a href="./makaleler.html" class="navbar--item">Makaleler</a>
+        </li>
+      </ul>
+      <a class="logo" href="./index.html"
+        ><img src="./assets/logo.svg" alt="Logo=Uzm. Kl. Psk. Elif Güşta Aydın"
+      /></a>
+      <ul class="navbar--secondlist hidden-md hidden-sm">
+        <li><a href="./gorusler.html" class="navbar--item">Görüşler</a></li>
+        <li><a href="./online.html" class="navbar--item">Online</a></li>
+        <li>
+          <a href="./randevu.html" class="navbar--item">Randevu Al</a>
+        </li>
+        <li>
+          <a href="./iletisim.html" class="navbar--item">İletişim </a>
+        </li>
+      </ul>
+    </nav>
+    <hr />
+
+    <main class="main--seans">
+      <h1 class="seans--h1">Randevu Alın</h1>
+      <h4 class="seans--h4">
+        Randevu almak için aşağıda formu doldurmanız gerekmektedir. En kısa
+        sürede sizi arayacağız.
+      </h4>
+
+      <form method="post" action="https://register-demo.org">
+        <div class="seans__form">
+          <fieldset>
+            <section>
+              <label for="fullname" class="text-center">Ad-Soyad</label>
+              <input
+                class="input--100 input--500"
+                id="fullname"
+                name="fullname"
+                type="text"
+                placeholder="Dolduran kişi"
+                required
+              />
+            </section>
+            <section>
+              <legend class="text-center">Görüşülecek kişi?</legend>
+              <div class="radiochoice">
+                <div>
+                  <input
+                    class="radiocheck"
+                    id="seemswho"
+                    type="radio"
+                    name="seemswho"
+                    value="kendim"
+                    checked
+                  />
+                  <label for="seemswho">Kendim</label>
+                </div>
+                <div>
+                  <input
+                    class="radiocheck"
+                    id="seemswho"
+                    type="radio"
+                    name="seemswho"
+                    value="es"
+                  /><label for="seemswho">Eşim</label>
+                </div>
+                <div>
+                  <input
+                    class="radiocheck"
+                    id="seemswho"
+                    type="radio"
+                    name="seemswho"
+                    value="cocuk"
+                  /><label for="seemswho">Çocuğum</label>
+                </div>
+                <div>
+                  <input
+                    class="radiocheck"
+                    id="seemswho"
+                    type="radio"
+                    name="seemswho"
+                    value="yakin"
+                  /><label for="seemswho">Yakınım</label>
+                </div>
+              </div>
+            </section>
+            <section>
+              <label for="fullname" class="text-center"
+                >Kişinin Adı-Soyadı</label
+              >
+              <input
+                class="input--100 input--500"
+                id="fullname"
+                name="fullname"
+                type="text"
+                placeholder="Eğer kendiniz için dolduruyorsanız, adınızı yazınız."
+                required
+              />
+            </section>
+            <section>
+              <label class="text-center" for="age">Kişinin Yaşı</label>
+              <input
+                class="input--100 input--500"
+                id="age"
+                name="age"
+                type="number"
+                placeholder="Görüşme yapılacak kişinin yaşı"
+                min="2"
+                max="120"
+                required
+              />
+            </section>
+          </fieldset>
+          <hr class="hidden-lg" />
+          <fieldset>
+            <section>
+              <label class="text-center" for="email">Email</label>
+              <input
+                class="input--100 input--500"
+                type="email"
+                id="email"
+                name="email"
+                placeholder="kişi@outlook.com"
+                required
+              />
+            </section>
+            <section>
+              <label class="text-center" for="phone">Telefon Numarası</label>
+              <input
+                class="input--100 input--500"
+                class="personal"
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="05556667788"
+                required
+              />
+            </section>
+
+            <section>
+              <label class="text-center" for="date">Randevu Tarih</label>
+              <input
+                class="input--100 input--500"
+                type="date"
+                id="date"
+                name="date"
+                placeholder="30.09.2024"
+                required
+              />
+            </section>
+
+            <section>
+              <label class="text-center" for="time">Randevu Saat</label>
+              <input
+                class="input--100 input--500"
+                type="time"
+                id="time"
+                name="time"
+                placeholder=""
+                min="09:00"
+                max="20:00"
+                required
+              />
+            </section>
+          </fieldset>
+        </div>
+        <div class="btn--row">
+          <input type="submit" value="Gönder" class="btn" />
+          <input type="submit" value="Reset" class="btn" />
+        </div>
+      </form>
+    </main>
+
+    <hr />
+
+    <footer>
+      <p class="footer-text--name">By Sinem Güner</p>
+      <div class="footer--icons">
+        <a
+          href="https://www.instagram.com/klinikpsikologelifgusta"
+          target="_blank"
+          ><img src="./assets/instagram.svg" alt="Logo Instagram"
+        /></a>
+        <a
+          href="https://www.linkedin.com/in/elif-g%C3%BC%C5%9Fta-aydin-4a15941b5/"
+          target="_blank"
+          ><img src="./assets/linkedin.svg" alt="Logo Linkedin"
+        /></a>
+        <a href="https://x.com/ElifGusta" target="_blank"
+          ><img src="./assets/twitter.svg" alt="Logo Twitter"
+        /></a>
+      </div>
+      <p class="footer-text--year">2025 Eylül</p>
+    </footer>
+  </body>
+</html>
